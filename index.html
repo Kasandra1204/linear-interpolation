@@ -1,40 +1,184 @@
-<!-- return;
-}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+    <title>Linear Interpolation</title>
 
-if (t < 0 || t > 1){
-    document.getElementByld("result").innerHTML
-=
-      "Please enter t between 0 and 1.";
-    return;
-}
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f2f5f7;
+        margin: 0;
+        color: #222;
+      }
 
-let result = A + t *(B-A);
+      header {
+        background: #263238;
+        color: white;
+        text-align: center;
+        padding: 30px;
+      }
 
-document.getElementByld("result").innerHTML =
-  "Result: " + result.toFixed(2);
-}
-</script>
+      nav {
+        background: #37474f;
+        text-align: center;
+        padding: 15px;
+      }
 
-</body>
-</html>
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+      }
+
+      section {
+        max-width: 850px;
+        margin: 25px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+      }
+
+      h2 {
+        color: #263238;
+      }
+
+      formula {
+        background: #eeeeee;
+        padding: 20px;
+        text-align: center;
+        font-size: 20px;
+        border-radius: 8px;
+      }
+
+      input {
+        padding: 10px;
+        margin: 5px;
+        width: 100px;
+      }
+
+      button {
+        padding: 10px 20px;
+        cursor: pointer;
+      }
+
+      #result {
+        margin-top: 15px;
+        font-weight: bold;
+        font-size: 20px;
+      }
+
+      footer {
+        background: #263238;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+
+  <header>
+    <h1>Linear Interpolation</h1>
+    <p>A Simple Guide and Calculator</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#formula">Formula</a>
+    <a href="#example">Example</a>
+    <a href="#calculator">Calculator</a>
+  </nav>
+
+  <section id="about">
+    <h2>What is Linear Interpolation?</h2>
+
+    <p>Linear interpolation is a method used to estimate an unknown value between two known values.</p>
+
+    <p>It is commonly used in Numerical Analysis, mathematics, enginnering, and data analysis.</p>
+  </section>
+
+  <section id="formula">
+    <h2>Formula</h2>
+
+    <div class="formula">
+      y = y1 + [(x - x1)/(x2 - x1)]*(y2 - y1)
+    </div>
+
+    <p>Where:</p>
+
+    <ul>
+      <li>X1 and y1 = first known point</li>
+      <li>x2 and x2 = second known point</li>
+      <li>x = value that we want to find</li>
+      <li>y = estimated value</li>
+    </ul>
+    </section>
+
+  </section id="example">
+    <h2>Example</h2>
+
+    <p>Given:</p>
+
+    <p>(x1 y1)= (2,10)</p>
+    <p>(x2 y2)= (6,30)</p>
+    <p>x = 4</p>
+
+    <p>Solution:</p>
+    <p>y =10 + [(4-2)/(6-2)]*(30-10)</p>
+    <p>y =10 + (2/4)*20</p>
+    <p>y =10 + 10 + 10</p>
+
+    <p><b>Answer:y= 20</b></p>
+    </section>
+
+    <section id="calculator">
+      <h2>Linear Interpolation Calculator </h2>
+
+      <p>Enter the values below:</p>
+
+      <input type="number"id="x1" placeholder="x1">
+      <input type="number"id="y1" placeholder="y1">
+      <input type="number"id="x2" placeholder="x2">
+      <input type="number"id="y2" placeholder="y2">
+      <input type="number"id="x" placeholder="x">
+
+      <button onclick="calculate()">Calculate</button>
+
+      <div id="result"></div>
+    </section>
+
+    <footer>
+      <p>linear Interpolation Website</p>
+      <p>Created for Educational Purposes</p>
+    </footer>
+
+    <script>
+
+      function calculate() {
+        let x1 = Number(document.getElementByld("x1").value);
+        let y1 = Number(document.getElementByld("y1").vlue);
+        let x2 = Number(document.getElementBuld("x2").vlue);
+        let y2 = Number(document.getElementByld("y2").value);
+        let x = Number(document.getElementByld("x").value);
+
+        if (x2=== x1) {
+          document.getElementByld("result").innerHTML = "Error: x1 and x2 cannot be the same.";
+          return;
+        }
+
+        let y = y1 + ((x - x1) / (x2 - x1)) * (y2 - y1);
+
+        document.getElementByld("result").innerHTML = "Result: " + y.toFixed(2);
+      }
+
+    </script>
+
+  </body>
+  </html>
 
 
 
-
-
-
-
-
-
-
-
- -->
-<html>
-
-<body>
-  <h1>YOUR NAME</h1>
-  <p>Welcome to my website!</p>
-  <img src="https://content.codecademy.com/articles/github-pages-via-web-app/happy-ice-cream.gif" />
-</body>
-
-</html>
